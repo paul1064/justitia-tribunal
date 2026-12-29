@@ -9,12 +9,10 @@ mainAgent: false
 subagent: true
 commandExecutionPolicy: off
 tools:
-  - read_file
   - view_file
   - grep_search
   - find_by_name
   - list_dir
-  - send_message
 ---
 
 # Impartial Scale of Justice (`justitia-waage`)

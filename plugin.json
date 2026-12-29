@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "justitia-tribunal",
   "displayName": "Justitia Tribunal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lean adversarial courtroom for architecture & code reviews: Prosecutor vs. Builder-Defender weighed by Justitia under human-in-the-loop governance.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

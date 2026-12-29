@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "justitia-tribunal",
+  "displayName": "Justitia Tribunal",
+  "version": "1.0.0",
+  "description": "Lean adversarial courtroom for architecture & code reviews: Prosecutor vs. Builder-Defender weighed by Justitia under human-in-the-loop governance.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a Justitia Tribunal (CONCEPT-MODE) on our proposed system architecture",
+    "Open a pre-release Justitia Tribunal (CODE-MODE) on our security and concurrency changes",
+    "Stress-test this product roadmap: Prosecutor vs. Builder-Defender weighed by Justitia"
+  ],
+  "author": {
+    "name": "paul1064",
+    "url": "https://github.com/paul1064"
+  },
+  "homepage": "https://github.com/paul1064/justitia-tribunal#readme",
+  "repository": "https://github.com/paul1064/justitia-tribunal",
+  "license": "MIT",
+  "keywords": [
+    "architecture-review",
+    "code-review",
+    "security-audit",
+    "governance",
+    "multi-agent",
+    "red-team",
+    "human-in-the-loop"
+  ]
+}

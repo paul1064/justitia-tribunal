@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Justitia Tribunal">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e17"/>
+      <stop offset="100%" stop-color="#172038"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="50%" stop-color="#f5b942"/>
+      <stop offset="100%" stop-color="#c68411"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe padding baked in (24px margin on 256x256 canvas), high contrast on Light & Dark themes -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#bg)" stroke="url(#gold)" stroke-width="6"/>
+  <line x1="128" y1="60" x2="128" y2="194" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M92 196 H164" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="60" r="11" fill="url(#gold)"/>
+  <line x1="64" y1="90" x2="192" y2="90" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Prosecutor Scale (Crimson) -->
+  <line x1="70" y1="90" x2="54" y2="138" stroke="#ff4d6d" stroke-width="3"/>
+  <line x1="70" y1="90" x2="86" y2="138" stroke="#ff4d6d" stroke-width="3"/>
+  <path d="M46 138 Q70 158 94 138 Z" fill="#ff4d6d"/>
+  <!-- Defender Scale (Emerald) -->
+  <line x1="186" y1="90" x2="170" y2="138" stroke="#22f59e" stroke-width="3"/>
+  <line x1="186" y1="90" x2="202" y2="138" stroke="#22f59e" stroke-width="3"/>
+  <path d="M162 138 Q186 158 210 138 Z" fill="#22f59e"/>
+</svg>

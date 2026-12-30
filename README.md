@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/hero.jpg" alt="justitia-tribunal Hero" width="100%" /></p>
+
 # ⚖️ Justitia Tribunal
 
 **Lean Adversarial Architecture & Code Review Courtroom for Google Antigravity**  
